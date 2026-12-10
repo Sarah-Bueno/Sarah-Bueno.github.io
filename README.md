@@ -1,32 +1,70 @@
-# Sarah Bueno Rocha — Portfolio
 
-Static portfolio website made for GitHub Pages.
+# Sarah Bueno Rocha | Professional Portfolio
 
-## Publish with GitHub Pages
+Personal portfolio focused on Data Science, Artificial Intelligence,
+Data Analytics and technological innovation.
 
-### Recommended option: `Sarah-Bueno.github.io`
+**[Explore my portfolio](https://sarah-bueno.github.io/)**
 
-1. Go to GitHub and create a **public** repository named exactly:
-   `Sarah-Bueno.github.io`
-2. Upload these files to the root of the repository:
-   - `index.html`
-   - `style.css`
-   - `script.js`
-3. Commit the files.
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose:
-   - Source: **Deploy from a branch**
-   - Branch: **main**
-   - Folder: **/(root)**
-6. Save.
-7. Your site should become available at:
-   `https://Sarah-Bueno.github.io`
+## About Me
 
-## Alternative
+I am an undergraduate student in Data Science and Artificial
+Intelligence at the Federal University of Santa Maria (UFSM), Brazil.
 
-If you create a repository called `portfolio`, GitHub Pages will normally publish it at:
-`https://Sarah-Bueno.github.io/portfolio/`
+My interests include data engineering, exploratory data analysis,
+artificial intelligence, business intelligence, research and
+technology-driven entrepreneurship.
 
-## Before publishing
+I am passionate about transforming data into meaningful insights
+and developing solutions to real-world problems.
 
-Review the text and confirm that every project/activity is described exactly as you want.
+## Technical Skills
+
+| Area | Technologies |
+|---|---|
+| Programming | Python, SQL |
+| Data Analysis | Pandas, NumPy |
+| Data Visualization | Matplotlib, Power BI, Looker Studio |
+| Data Engineering | ETL, APIs, SQLite |
+| Development Tools | Git, GitHub, VS Code, Google Colab |
+| Web Development | HTML, CSS, JavaScript |
+
+## Featured Projects
+
+| Project | Area |
+|---|---|
+| [Divine Black’s Studio](https://github.com/Sarah-Bueno/divine-blacks-studio) | AI & Entrepreneurship |
+| [Oscar Data Pipeline](https://github.com/Sarah-Bueno/oscar-data-pipeline) | Data Engineering |
+| [Brazilian Agricultural GDP Analysis](https://github.com/Sarah-Bueno/analise-pib-agropecuaria-brasil) | Data Analysis & Research |
+| [Brazilian Films Data Pipeline](https://github.com/Sarah-Bueno/brazilian-films-data-pipeline) | Data Engineering |
+| [Urban Traffic Analysis](https://github.com/Sarah-Bueno/analise-exploratoria-trafego-urbano) | Exploratory Data Analysis |
+| [Sales Dashboard](https://github.com/Sarah-Bueno/dashboard-vendas-looker-studio) | Business Intelligence |
+| [Demographic Census Dashboard](https://github.com/Sarah-Bueno/dashboard-censo-demografico-power-bi) | Business Intelligence |
+
+## Academic and Professional Interests
+
+- Artificial Intelligence and intelligent systems
+- Data Science and statistical analysis
+- Data Engineering and automation
+- Business Intelligence
+- Scientific research
+- Innovation and entrepreneurship
+
+## About This Website
+
+This portfolio was developed using HTML, CSS and JavaScript
+and is hosted on GitHub Pages.
+
+The website is continuously updated to reflect my academic
+development, technical projects and professional experiences.
+
+## Connect With Me
+
+- [GitHub](https://github.com/Sarah-Bueno)
+- [Professional Portfolio](https://sarah-bueno.github.io/)
+
+---
+
+**Sarah Bueno Rocha**
+
+Data Science & Artificial Intelligence | UFSM
